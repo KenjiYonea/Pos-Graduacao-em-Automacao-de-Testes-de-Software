@@ -1,0 +1,27 @@
+{
+  "name": "pos-graduacao-em-automacao-de-testes-de-software",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KenjiYonea/Pos-Graduacao-em-Automacao-de-Testes-de-Software.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/KenjiYonea/Pos-Graduacao-em-Automacao-de-Testes-de-Software/issues"
+  },
+  "homepage": "https://github.com/KenjiYonea/Pos-Graduacao-em-Automacao-de-Testes-de-Software#readme",
+  "dependencies": {
+    "mocha": "^11.7.6"
+  }
+}
